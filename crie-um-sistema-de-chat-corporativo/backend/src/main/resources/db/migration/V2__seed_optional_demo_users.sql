@@ -1,0 +1,2 @@
+-- Keep this migration empty for production LDAP/AD.
+-- Demo users are created automatically only after successful LDAP login.
